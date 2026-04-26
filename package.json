@@ -1,0 +1,49 @@
+{
+  "name": "pug-layers",
+  "version": "1.0.0",
+  "description": "Express middleware that extends res.render to serve pug templates at any layer of their extends chain",
+  "main": "index.js",
+  "keywords": [
+    "pug",
+    "express",
+    "partial",
+    "render",
+    "layers",
+    "extends"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "express": ">=4",
+    "pug": ">=3"
+  },
+  "dependencies": {
+    "debug": "^4.0.0"
+  },
+  "devDependencies": {
+    "express": "^5.2.1",
+    "jest": "^30.3.0",
+    "pug": "^3.0.0",
+    "supertest": "^7.2.2"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "jest": {
+    "collectCoverage": true,
+    "coverageDirectory": "coverage",
+    "collectCoverageFrom": [
+      "index.js"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "lines": 90,
+        "functions": 90,
+        "branches": 80
+      }
+    },
+    "coverageReporters": [
+      "text",
+      "lcov"
+    ]
+  }
+}
