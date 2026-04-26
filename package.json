@@ -1,12 +1,7 @@
 {
-  "name": "pug-layers",
+  "name": "@oziabr/pug-layers",
   "version": "1.0.0",
   "description": "Express middleware that extends res.render to serve pug templates at any layer of their extends chain",
-  "main": "index.js",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Oziabr/pug-layers.git"
-  },
   "keywords": [
     "pug",
     "express",
@@ -15,10 +10,23 @@
     "layers",
     "extends"
   ],
+  "homepage": "https://github.com/Oziabr/pug-layers#readme",
+  "bugs": {
+    "url": "https://github.com/Oziabr/pug-layers/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Oziabr/pug-layers.git"
+  },
   "license": "MIT",
-  "peerDependencies": {
-    "express": ">=4",
-    "pug": ">=3"
+  "author": "Yury (oziabr)",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "jest"
   },
   "dependencies": {
     "debug": "^4.0.0"
@@ -29,8 +37,9 @@
     "pug": "^3.0.0",
     "supertest": "^7.2.2"
   },
-  "scripts": {
-    "test": "jest"
+  "peerDependencies": {
+    "express": ">=4",
+    "pug": ">=3"
   },
   "jest": {
     "collectCoverage": true,
