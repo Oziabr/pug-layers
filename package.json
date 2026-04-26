@@ -3,6 +3,10 @@
   "version": "1.0.0",
   "description": "Express middleware that extends res.render to serve pug templates at any layer of their extends chain",
   "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Oziabr/pug-layers.git"
+  },
   "keywords": [
     "pug",
     "express",
